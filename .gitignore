@@ -1,0 +1,5 @@
+artefatos/
+processadores_treinados/
+*.pkl
+*.pyc
+__pycache__/
