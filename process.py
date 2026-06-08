@@ -348,13 +348,13 @@ def main():
         return
     
     #1- CARREGAR DADOS
-    print(f"\n📂 Carregando arquivo: {os.path.basename(CAMINHO_CSV)}")
+    print(f"\n Carregando arquivo: {os.path.basename(CAMINHO_CSV)}")
     df_original = pd.read_csv(CAMINHO_CSV, encoding='utf-8', sep=';')
     print(f"   Shape: {df_original.shape[0]} linhas × {df_original.shape[1]} colunas")
     
     # Verificar se coluna alvo existe
     if COLUNA_ALVO not in df_original.columns:
-        print(f"\n❌ ERRO: Coluna '{COLUNA_ALVO}' não encontrada!")
+        print(f"\n ERRO: Coluna '{COLUNA_ALVO}' não encontrada!")
         print(f"   Colunas disponíveis: {list(df_original.columns)}")
         return
     
